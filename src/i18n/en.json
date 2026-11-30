@@ -299,7 +299,7 @@
   },
   "education": {
     "kicker": "Where I study",
-    "label": "Education, classmates and friends",
+    "label": "Education and friends",
     "schools": [
       {
         "id": "chc",
@@ -314,10 +314,9 @@
         "field": "Secondary school"
       }
     ],
-    "caption": "The classmates and friends I study and build things with.",
-    "friendsLabel": "Classmates and friends",
+    "caption": "The friends I study and build things with.",
+    "friendsLabel": "Friends",
     "relations": {
-      "classmate": "Classmate",
       "friend": "Friend"
     },
     "github": "GitHub",
@@ -378,6 +377,10 @@
       "asphinals": {
         "name": "Jáchyym",
         "role": "The Musician"
+      },
+      "tereza": {
+        "name": "Tereza Mrázová",
+        "role": ""
       }
     },
     "visitSchool": "Visit {name} website"
