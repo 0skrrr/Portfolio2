@@ -314,10 +314,9 @@
         "field": "Základní škola"
       }
     ],
-    "caption": "Spolužáci a přátelé, se kterými studuji a tvořím.",
-    "friendsLabel": "Spolužáci a přátelé",
+    "caption": "Přátelé, se kterými studuji a tvořím.",
+    "friendsLabel": "Přátelé",
     "relations": {
-      "classmate": "Spolužák",
       "friend": "Kamarád"
     },
     "github": "GitHub",
@@ -378,6 +377,10 @@
       "asphinals": {
         "name": "Jáchyym",
         "role": "Muzikant"
+      },
+      "tereza": {
+        "name": "Tereza Mrázová",
+        "role": ""
       }
     },
     "visitSchool": "Navštívit web školy {name}"
