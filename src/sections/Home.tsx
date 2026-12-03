@@ -58,7 +58,7 @@ export function Home() {
             <a href={s.href} target="_blank" rel="noreferrer" data-preview={s.preview} aria-label={t.home.socials[s.id]}>
               {/* Painted through a mask so the icon takes the exact blend colour (a filtered white <img> came out mint-tinted). The hidden <img> just sizes the box. */}
               <span className="socials__icon" style={{ maskImage: `url(${s.icon})`, WebkitMaskImage: `url(${s.icon})` }}>
-                <img src={s.icon} alt="" />
+                <img src={s.icon} alt="" width={s.iconSize[0]} height={s.iconSize[1]} />
               </span>
             </a>
           </li>

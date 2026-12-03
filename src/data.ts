@@ -30,11 +30,11 @@ export const photoCredit = { photographer: '', photographerHref: '', cutoutTool:
  * `handle` is what the contact drawer shows and copies; a social without one stays out of the drawer
  * (set it once the link is real). `preview: 'github'` shows a GitHub card on hover.
  */
-export const socials: { id: SocialId; href: string; icon: string; handle?: string; preview?: Preview }[] = [
-  { id: 'discord', href: 'https://discord.com/users/783236003066019882', icon: asset('social1.svg') },
-  { id: 'email', href: `mailto:${profile.email}`, icon: asset('social3.svg'), handle: profile.email },
-  { id: 'linkedin', href: 'https://www.linkedin.com/in/oskar-kop%C4%8Dil-b68aa0368', icon: asset('social2.svg') },
-  { id: 'github', href: 'https://github.com/0skrrr', icon: asset('github.svg'), handle: 'github.com/0skrrr', preview: 'github' },
+export const socials: { id: SocialId; href: string; icon: string; iconSize: [number, number]; handle?: string; preview?: Preview }[] = [
+  { id: 'discord', href: 'https://discord.com/users/783236003066019882', icon: asset('social1.svg'), iconSize: [58, 45] },
+  { id: 'email', href: `mailto:${profile.email}`, icon: asset('social3.svg'), iconSize: [60, 45], handle: profile.email },
+  { id: 'linkedin', href: 'https://www.linkedin.com/in/oskar-kop%C4%8Dil-b68aa0368', icon: asset('social2.svg'), iconSize: [45, 45] },
+  { id: 'github', href: 'https://github.com/0skrrr', icon: asset('github.svg'), iconSize: [45, 45], handle: 'github.com/0skrrr', preview: 'github' },
 ]
 
 /** Hover previews for outgoing links: a GitHub profile card, or a screenshot of any other site. */

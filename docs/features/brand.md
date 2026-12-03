@@ -27,3 +27,9 @@ The main logo is the **unsmoothed** silhouette with OSKAR. centred (original-edg
 Skill logos in `public/assets/logos` are stored at most 128px on the long side (256px for the Unity wordmark): they render at 44px, so 128px covers 2–3× screens. Source files at 1–4K made ~2 MB of the page weight. Resize new logos the same way (`sips -Z 128 file.png`).
 
 Friend avatars load from `avatars.githubusercontent.com/<user>`, not `github.com/<user>.png`: the latter redirects through github.com, which sets a third-party cookie Lighthouse flags.
+
+## Font (self-hosted)
+Urbanist is served from `public/fonts/` (variable woff2, one file per subset: latin + latin-ext for Czech), declared in an inline `<style>` in index.html so the URLs stay relative to the page. Only the latin file is preloaded; latin-ext loads on demand via `unicode-range`. This removed the render-blocking Google Fonts stylesheet and two extra origins. To update, re-download from fonts.googleapis.com with a modern Chrome user agent (otherwise it returns .ttf).
+
+## Social icon sizes
+Each entry in `socials` (src/data.ts) carries `iconSize`, the SVG's intrinsic size, written as width/height on the sizing `<img>` so the browser reserves space before the SVG loads. CSS still sets the real height; the attributes only give the aspect ratio. Update `iconSize` if an icon file changes.
