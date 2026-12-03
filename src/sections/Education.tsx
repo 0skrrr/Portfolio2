@@ -53,17 +53,17 @@ function FriendCard({ f }: { f: (typeof friends)[number] }) {
           <span className="friend__links">
             {f.github && (
               <a href={f.github} target="_blank" rel="noreferrer" data-preview="github" aria-label={fmt(t.education.onGithub, { name })}>
-                <img src={asset('github.svg')} alt="" /> {t.education.github}
+                <img src={asset('github.svg')} alt="" width={10} height={10} /> {t.education.github}
               </a>
             )}
             {f.linkedin && (
               <a href={f.linkedin} target="_blank" rel="noreferrer" aria-label={fmt(t.education.onLinkedin, { name })}>
-                <img src={asset('social2.svg')} alt="" /> {t.education.linkedin}
+                <img src={asset('social2.svg')} alt="" width={10} height={10} /> {t.education.linkedin}
               </a>
             )}
             {f.instagram && (
               <a href={f.instagram} target="_blank" rel="noreferrer" aria-label={fmt(t.education.onInstagram, { name })}>
-                <img src={asset('instagram.svg')} alt="" /> {t.education.instagram}
+                <img src={asset('instagram.svg')} alt="" width={10} height={10} /> {t.education.instagram}
               </a>
             )}
             {f.spotify && (
