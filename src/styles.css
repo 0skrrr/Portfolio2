@@ -119,7 +119,7 @@ img { display: block; max-width: 100%; }
 .theme { display: inline-flex; align-items: center; gap: 0.6em; letter-spacing: inherit; text-transform: inherit; padding-bottom: 3px; }
 .theme__swatch { width: 0.9em; height: 0.9em; border: 1.5px solid currentColor; border-radius: 50%; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
 .lang { display: flex; gap: 4px; }
-.lang button { letter-spacing: inherit; padding: 2px 3px 3px; opacity: 0.5; border-bottom: 1.5px solid transparent; transition: opacity 0.2s; }
+.lang button { letter-spacing: inherit; padding: 2px 3px 3px; opacity: 0.72; border-bottom: 1.5px solid transparent; transition: opacity 0.2s; }
 .lang button:hover { opacity: 0.85; }
 .lang button[aria-pressed='true'] { opacity: 1; border-bottom-color: currentColor; }
 
