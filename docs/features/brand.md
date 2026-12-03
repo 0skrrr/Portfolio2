@@ -22,3 +22,8 @@ The main logo is the **unsmoothed** silhouette with OSKAR. centred (original-edg
 
 ## Share card
 `public/og.png`: 1200×630, the light logo centred on cream. Share cards need an absolute URL, so the `siteUrl` Vite plugin fills `%SITE_URL%` from the `SITE_URL` env var (set in `.github/workflows/deploy.yml`). Without it (local builds) the og:image tags are removed rather than shipped broken.
+
+## Image weight
+Skill logos in `public/assets/logos` are stored at most 128px on the long side (256px for the Unity wordmark): they render at 44px, so 128px covers 2–3× screens. Source files at 1–4K made ~2 MB of the page weight. Resize new logos the same way (`sips -Z 128 file.png`).
+
+Friend avatars load from `avatars.githubusercontent.com/<user>`, not `github.com/<user>.png`: the latter redirects through github.com, which sets a third-party cookie Lighthouse flags.

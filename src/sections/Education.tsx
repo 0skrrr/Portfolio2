@@ -10,7 +10,7 @@ const AVATAR_SIZE = 96
 function avatarSrc(f: (typeof friends)[number]): string | null {
   if (f.avatar) return f.avatar
   const user = f.github ? githubUser(f.github) : null
-  return user ? `https://github.com/${user}.png?size=${AVATAR_SIZE}` : null
+  return user ? `https://avatars.githubusercontent.com/${user}?s=${AVATAR_SIZE}` : null
 }
 
 const JITTER = 1.6
