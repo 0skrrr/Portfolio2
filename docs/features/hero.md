@@ -29,3 +29,9 @@ Below 760px the up arrow drops under the header row (Contact / theme / language)
 ## Contact portrait
 `public/assets/photos/portrait.jpg` (`portraitPhoto` in data.ts) is shown under the contact rows with a red offset shadow (currently IMG_0084). It is shown uncropped at its own aspect ratio, so centre the face in the exported file itself (IMG_0084 has 12% trimmed off the left).
 It's exported through a browser canvas (orientation applied, 1000px long side, JPEG 80%) so **no EXIF/XMP metadata** — camera, lens, timestamps, GPS — ships with it. Re-export any replacement the same way rather than copying the camera file.
+
+## Intro speed and Lighthouse
+
+The intro timeline runs at `INTRO_SPEED` (1.6×) in `Intro.tsx`. Lighthouse's Speed Index counts every frame until the screen stops changing, so a long intro costs score even though the page itself is ready. A click or key press still skips ahead at 4× on top of that.
+
+The chrome text (contact, theme, language, minimap, arrow labels) uses `mix-blend-mode: difference`. axe/Lighthouse cannot model blend modes and may report contrast as low on those elements; the real rendered contrast is ink on cream. The unselected language button keeps opacity at 0.72 so it passes 4.5:1 even by axe's calculation.

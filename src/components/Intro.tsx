@@ -19,6 +19,8 @@ const insetTo = (el: Element) => {
   return `inset(${px(r.top)} ${px(window.innerWidth - r.right)} ${px(window.innerHeight - r.bottom)} ${px(r.left)})`
 }
 
+const INTRO_SPEED = 1.6
+
 const fontsReady = () =>
   Promise.race([document.fonts?.load('700 100px Urbanist') ?? Promise.resolve(), new Promise((r) => setTimeout(r, 1800))])
 
@@ -43,7 +45,7 @@ export function Intro({ handoff, onReveal, onDone }: Props) {
       }
 
       const full = 'inset(0px 0px 0px 0px)'
-      const tl = gsap.timeline({ paused: true, onComplete: onDone })
+      const tl = gsap.timeline({ paused: true, onComplete: onDone }).timeScale(INTRO_SPEED)
       if (reduce) {
         tl.call(onReveal).to(root.current, { autoAlpha: 0, duration: 0.4, delay: 0.2 })
       } else {
@@ -81,7 +83,7 @@ export function Intro({ handoff, onReveal, onDone }: Props) {
       }
 
       // Click / key skips ahead.
-      const skip = () => tl.timeScale(4)
+      const skip = () => tl.timeScale(INTRO_SPEED * 4)
       window.addEventListener('pointerdown', skip, { once: true })
       window.addEventListener('keydown', skip, { once: true })
       let cancelled = false
