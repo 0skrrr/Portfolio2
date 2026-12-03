@@ -196,7 +196,7 @@ export default function App() {
           {locales.length > 1 && (
             <nav className="lang" aria-label={t.nav.language}>
               {locales.map((l) => (
-                <button key={l.code} lang={l.t.meta.lang} aria-pressed={l.code === code} aria-label={l.t.meta.label} onClick={() => setCode(l.code)}>
+                <button key={l.code} lang={l.t.meta.lang} aria-pressed={l.code === code} title={l.t.meta.label} onClick={() => setCode(l.code)}>
                   {l.t.meta.short}
                 </button>
               ))}
