@@ -381,6 +381,10 @@
       "tereza": {
         "name": "Terka Mrázová",
         "role": ""
+      },
+      "danielHenych": {
+        "name": "Daniel Henych",
+        "role": ""
       }
     },
     "visitSchool": "Visit {name} website"
