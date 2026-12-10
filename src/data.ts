@@ -99,7 +99,7 @@ export const friends: { id: FriendId; relation: Relation; github?: string; linke
   { id: 'davidHrb', relation: 'friend', github: 'https://github.com/David-Hrb', portfolio: 'https://www.davidhrbacek.dev/en' },
   { id: 'dravlix', relation: 'friend', github: 'https://github.com/Dravlix', portfolio: 'https://tomecek.dev' },
   { id: 'maxikbe', relation: 'friend', github: 'https://github.com/maxikbe', portfolio: 'https://belunekmax.me' },
-  { id: 'vojtaucz', relation: 'friend', github: 'https://github.com/vojtaucz', portfolio: 'https://vojtaucz.github.io/Portfolio/' },
+  { id: 'vojtaucz', relation: 'friend', github: 'https://github.com/vojtaucz', portfolio: 'https://vojtechusela.xyz/' },
   { id: 'asphinals', relation: 'friend', instagram: 'https://www.instagram.com/asphinals/', spotify: 'https://open.spotify.com/artist/6gclKPlpzyCCAzYaGDkgBX', avatar: 'https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e0a3fff80adf3cbe7977c7f2' },
   { id: 'tereza', relation: 'friend', github: 'https://github.com/Terez666', portfolio: 'https://terezamrazova.eu' },
 ]
