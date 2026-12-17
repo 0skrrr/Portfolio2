@@ -214,7 +214,12 @@
             "heading": "The outcome",
             "text": "HearBy runs as a native macOS app and an Android app from one codebase, analysing 20 seconds of audio in about one second. Voice becomes a live line you can read at a glance, with subtitles underneath and the option to record it."
           }
-        ]
+        ],
+        "teamPhoto": {
+          "alt": "Team Detrio at their hackathon table: Kryštof sits at a laptop, Oskar points at a screen and Adris stands next to them holding headphones.",
+          "heading": "Made in under 24 hours",
+          "caption": "This is us at the AT&T Hackathon Junior 2026, probably testing the microphone and its visualisation. HearBy was made right here."
+        }
       },
       "predichess": {
         "title": "Predichess",

@@ -214,7 +214,12 @@
             "heading": "Výsledek",
             "text": "HearBy běží jako nativní aplikace pro macOS i Android z jednoho kódu a 20 sekund zvuku zanalyzuje zhruba za sekundu. Z hlasu se stane živá křivka, kterou přečtete na první pohled, s titulky pod ní a možností nahrávání."
           }
-        ]
+        ],
+        "teamPhoto": {
+          "alt": "Tým Detrio u stolu na hackathonu: Kryštof sedí u notebooku, Oskar ukazuje na obrazovku a Adris stojí vedle se sluchátky v ruce.",
+          "heading": "Hotovo za méně než 24 hodin",
+          "caption": "Tady jsme na AT&T Hackathonu Junior 2026, nejspíš když jsme zkoušeli mikrofon a jeho vizualizaci. HearBy vzniklo přímo tady."
+        }
       },
       "predichess": {
         "title": "Predichess",

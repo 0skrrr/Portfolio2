@@ -60,6 +60,11 @@ export const skills: { id: SkillId; side: 'left' | 'right'; top: number; tools: 
 /** Cover compositions (see components/Cover.tsx). Projects pick one by position unless `cover` is set. */
 export const COVERS = 5
 
+export type TeamPhotoData = {
+  image: string
+  people: { id: FriendId | 'me'; left: number; top: number }[]
+}
+
 export type Project = {
   id: ProjectId
   /** Live site / repo. */
@@ -76,10 +81,11 @@ export type Project = {
   tools?: SoftwareId[]
   /** Collaborators, named from the Education panel's friends. */
   team?: FriendId[]
+  teamPhoto?: TeamPhotoData
 }
 
 export const projects: Project[] = [
-  { id: 'hearby', href: 'https://github.com/0skrrr/HearBy', tools: ['figjam', 'typescript', 'tauri', 'figma', 'webstorm', 'github'], gallery: [1, 2, 3].map((n) => asset(`projects/hearby-${n}.jpg`)), preview: asset('projects/hearby-preview.jpg'), team: ['kriztov', 'adris'] },
+  { id: 'hearby', href: 'https://github.com/0skrrr/HearBy', tools: ['figjam', 'typescript', 'tauri', 'figma', 'webstorm', 'github'], gallery: [1, 2, 3].map((n) => asset(`projects/hearby-${n}.jpg`)), preview: asset('projects/hearby-preview.jpg'), team: ['kriztov', 'adris'], teamPhoto: { image: asset('projects/hearby-team.jpg'), people: [{ id: 'kriztov', left: 24.5, top: 45 }, { id: 'me', left: 47.2, top: 19.5 }, { id: 'adris', left: 71, top: 23.5 }] } },
   { id: 'predichess', href: 'https://0skrrr.github.io/Predichess/', tools: ['react', 'typescript', 'mysql', 'webstorm', 'github'], gallery: [1, 2, 3].map((n) => asset(`projects/predichess-${n}.jpg`)), preview: asset('projects/predichess-preview.jpg') },
   { id: 'graphite', href: 'https://github.com/0skrrr/graphite-releases', tools: ['graphite', 'react', 'typescript', 'tauri', 'figma', 'webstorm', 'github'], gallery: [1, 2, 3].map((n) => asset(`projects/graphite-${n}.jpg`)), preview: asset('projects/graphite-preview.jpg') },
 ]
