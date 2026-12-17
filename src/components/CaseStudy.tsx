@@ -5,6 +5,7 @@ import { useGSAP } from '@gsap/react'
 import { projects } from '../data'
 import { fmt, useT } from '../i18n'
 import { Cover } from './Cover'
+import { TeamPhoto } from './TeamPhoto'
 
 const no = (i: number) => String(i + 1).padStart(2, '0')
 
@@ -113,6 +114,8 @@ export function CaseStudy({ index, onClose, onGo }: { index: number; onClose: ()
             ))}
           </ol>
         </div>
+
+        {p.teamPhoto && 'teamPhoto' in c && <TeamPhoto photo={p.teamPhoto} text={c.teamPhoto} />}
 
         {!!p.gallery?.length && (
           <div className="case__gallery">
