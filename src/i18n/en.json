@@ -271,6 +271,34 @@
             "text": "An app I use every day, shipping updates that install over the old build and keep notes and settings. Flashcards are scheduled with FSRS, and experimental spaces for training, music and video grow on the same notes-and-tags foundation."
           }
         ]
+      },
+      "crayOn": {
+        "title": "Cray-On!",
+        "tag": "Game",
+        "year": "2026",
+        "role": "Design & development",
+        "tools": [
+          "Unity",
+          "C#",
+          "Photon Fusion 2",
+          "Blender",
+          "Figma"
+        ],
+        "summary": "A 3D multiplayer party game with a bit of horror. One player is a giant Painter who has to copy a picture but has no paint. Everyone else is a small coloured pencil, and the Painter paints with them.",
+        "sections": [
+          {
+            "heading": "The brief",
+            "text": "My third-year final project at Creative Hill College, half a year of work built around one randomly drawn word: pastelka, Czech for coloured pencil. My first idea stuck: everyone is a pencil, and something huge is hunting them because it wants to draw."
+          },
+          {
+            "heading": "The process",
+            "text": "I sketched the pencil in FigJam and modelled it in Blender, with legs made from its sharpened tip and a head that flips open when you talk into the microphone. Its length is its life: every stroke makes it shorter, but also faster and easier to hide. One player hosts the match over Photon Fusion, with proximity voice chat. The first canvas needed about 41 KB where the network allows 32, so I packed every brush point into two numbers. Ink outlines and flat, hatched shading make it all look drawn on paper."
+          },
+          {
+            "heading": "The outcome",
+            "text": "A playable game for Windows, macOS and Android with cross-play, five maps, ten power-ups and 14 pictures to copy. Each painting is scored on shape and on colour the way the human eye sees it, and the Painter needs 45% to win. The match ends with a podium and a gallery of everyone’s masterpieces, ready to save."
+          }
+        ]
       }
     },
     "cta": {
