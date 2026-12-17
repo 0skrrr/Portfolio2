@@ -271,6 +271,34 @@
             "text": "Aplikace, kterou používám každý den a jejíž aktualizace se instalují přes starou verzi a zachovají poznámky i nastavení. Kartičky se plánují podle FSRS a na stejném základu poznámek a štítků rostou experimentální prostory pro trénink, hudbu a video."
           }
         ]
+      },
+      "crayOn": {
+        "title": "Cray-On!",
+        "tag": "Hra",
+        "year": "2026",
+        "role": "Design a vývoj",
+        "tools": [
+          "Unity",
+          "C#",
+          "Photon Fusion 2",
+          "Blender",
+          "Figma"
+        ],
+        "summary": "3D multiplayerová party hra s trochou hororu. Jeden hráč je obří Malíř, který má překreslit předlohu, ale nemá žádné barvy. Ostatní jsou malé pastelky a Malíř maluje jimi.",
+        "sections": [
+          {
+            "heading": "Zadání",
+            "text": "Moje klauzurní práce ve 3. ročníku na Creative Hill College: půl roku práce kolem jednoho náhodně vylosovaného slova, pastelka. Zůstal jsem u prvního nápadu: všichni jsou pastelky a honí je něco obrovského, co chce kreslit."
+          },
+          {
+            "heading": "Postup",
+            "text": "Pastelku jsem naskicoval ve FigJamu a vymodeloval v Blenderu, s nohama z ořezaného hrotu a hlavou, která se odklápí, když mluvíte do mikrofonu. Její délka je její život: každý tah ji zkrátí, ale zároveň je rychlejší a líp se schová. Zápas hostuje jeden z hráčů přes Photon Fusion a hlasový chat je slyšet jen zblízka. První verze plátna potřebovala asi 41 KB, jenže síť dovolí 32, a tak jsem každý bod tahu zabalil do dvou čísel. Díky tušovým obrysům a plochému šrafovanému stínování vypadá všechno jako nakreslené na papíře."
+          },
+          {
+            "heading": "Výsledek",
+            "text": "Hratelná hra pro Windows, macOS a Android, které spolu můžou hrát dohromady, s pěti mapami, deseti doplňky a 14 předlohami. Každý obraz se hodnotí podle tvaru a podle barev tak, jak je vnímá lidské oko, a Malíř potřebuje k výhře 45 %. Zápas končí pódiem a galerií všech uměleckých děl, která si můžete uložit."
+          }
+        ]
       }
     },
     "cta": {
